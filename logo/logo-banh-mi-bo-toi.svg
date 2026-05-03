@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" fill="none" aria-labelledby="title desc">
+  <title id="title">B&#225;nh M&#236; B&#417; T&#7887;i</title>
+  <desc id="desc">Logo th&#432;&#417;ng hi&#7879;u b&#225;nh m&#236; b&#417; t&#7887;i</desc>
+  <ellipse cx="52" cy="58" rx="38" ry="22" fill="#C9A227" stroke="#5C3D1E" stroke-width="2.5"/>
+  <path d="M22 52 Q52 38 82 52" stroke="#5C3D1E" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="52" cy="58" rx="28" ry="14" fill="#E8C547" opacity="0.85"/>
+  <g transform="translate(88, 28)">
+    <path d="M18 8 L22 4 L26 8 L24 14 L18 14 Z" fill="#F5F0E6" stroke="#8B7355" stroke-width="1.2"/>
+    <path d="M14 14 Q18 22 22 32 Q26 22 30 14" fill="#E8E0D4" stroke="#8B7355" stroke-width="1.2"/>
+    <path d="M22 32 L22 42" stroke="#7A9E6E" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="130" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#3D2914">B&#225;nh M&#236;</text>
+  <text x="130" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#8B6914">B&#417; T&#7887;i</text>
+  <text x="130" y="98" font-family="system-ui, sans-serif" font-size="9" letter-spacing="0.35em" fill="#6B5344">TH&#416;M GI&#210;N &#183; CHU&#7848;N V&#7882;</text>
+</svg>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Bánh mì bơ tỏi — vàng mật ong, bơ tan chảy, thơm tỏi. Bento grid, đặt hàng nhanh." />
+  <title>Bánh Mì Bơ Tỏi — Thưởng thức ngay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="logo/LOGO.png" type="image/png" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">
+      <img src="logo/LOGO.png" alt="Logo Bánh Mì Bơ Tỏi" width="180" height="60" />
+      <span class="brand-text">
+        <strong>Bánh Mì Bơ Tỏi</strong>
+        <span>Thơm giòn · Chuẩn vị</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Menu chính">
+      <a href="#bento">Bento</a>
+      <a href="#dat-hang">Đặt hàng</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="bento" id="bento" aria-label="Bento grid thương hiệu">
+      <article class="cell cell--hero">
+        <div class="cell__media cell__media--hero">
+          <img
+            src="logo/banh-moi-ra-lo.jpg"
+            alt="Bánh mì bơ tỏi mới ra lò"
+            width="1400"
+            height="1400"
+            fetchpriority="high"
+          />
+          <div class="cell__media-overlay" aria-hidden="true"></div>
+          <div class="cell__hover-meta" role="tooltip">
+            <span>≈ 280 kcal / ổ</span>
+            <span>Bơ lạt · tỏi ta · không tạp chất</span>
+          </div>
+        </div>
+        <div class="cell__hero-caption">
+          <p class="eyebrow">Mới ra lò</p>
+          <h1>Vàng ươm — bơ chảy — tỏi thơm</h1>
+        </div>
+      </article>
+
+      <article class="cell cell--ingr">
+        <div class="cell__media">
+          <img
+            src="logo/oar2.jpg"
+            alt="Nguyên liệu bánh mì bơ tỏi"
+            width="800"
+            height="800"
+            loading="lazy"
+          />
+          <div class="cell__hover-meta">
+            <span>Tỏi băm nhuyễn</span>
+            <span>Phi thơm vừa lửa</span>
+          </div>
+        </div>
+        <div class="cell__body">
+          <h2>Nguyên liệu nổi bật</h2>
+          <p>Tỏi ta, bơ lạt, rau thơm — cân bằng vị ngọt mặn.</p>
+        </div>
+      </article>
+
+      <article class="cell cell--testi">
+        <blockquote class="quote">
+          “Nghe tiếng giòn, thơm tỏi — đúng kiểu vừa nướng xong.”
+          <cite>Chị Lan · Q.1</cite>
+        </blockquote>
+      </article>
+
+      <article class="cell cell--cta" id="dat-hang">
+        <div class="cell__cta-inner">
+          <p class="eyebrow eyebrow--on-dark">Sẵn sàng chưa?</p>
+          <h2 class="cell__cta-title">Thưởng thức ngay</h2>
+          <p class="cell__cta-lead">Nướng lại trước khi giao — vỏ giòn, ruột mềm.</p>
+          <a class="btn btn--honey" href="tel:+84900000000">Đặt hàng ngay</a>
+        </div>
+      </article>
+
+      <article class="cell cell--proc">
+        <h2>Quy trình trong ngày</h2>
+        <ol class="steps">
+          <li><span class="steps__icon" aria-hidden="true"></span> Tỏi + lá thơm — phi dịu mùi</li>
+          <li><span class="steps__icon steps__icon--butter" aria-hidden="true"></span> Bơ lạt đánh mịn, trộn đều</li>
+          <li><span class="steps__icon steps__icon--bake" aria-hidden="true"></span> Phết bơ — nướng vàng — giao nóng</li>
+        </ol>
+      </article>
+
+      <article class="cell cell--combo">
+        <span class="tag">Combo</span>
+        <h2>Gia đình · picnic</h2>
+        <p>4 ổ + sốt phô mai nhỏ + túi giữ nhiệt.</p>
+        <p class="price price--on-light">95.000đ</p>
+      </article>
+
+      <article class="cell cell--video" aria-label="Video ngắn ASMR bẻ bánh">
+        <div class="cell__video-wrap">
+          <video
+            class="cell__video"
+            poster="logo/banh-moi-ra-lo.jpg"
+            playsinline
+            muted
+            loop
+            preload="none"
+          >
+            <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4" />
+          </video>
+          <button type="button" class="video-toggle" aria-pressed="false" aria-label="Phát hoặc tạm dừng video">▶ ASMR</button>
+          <p class="video-note">Clip demo kỹ thuật — thay thẻ source bằng video bánh mì của bạn.</p>
+          <div class="cell__hover-meta cell__hover-meta--video">
+            <span>Tiếng vỏ giòn</span>
+            <span>Bẻ thử trong lò</span>
+          </div>
+        </div>
+      </article>
+
+      <aside class="cell cell--badges" aria-label="Cam kết">
+        <div class="badge">
+          <span class="badge__icon" aria-hidden="true">&#9671;</span>
+          <span class="badge__text">100% Organic <small>nguyên liệu chọn lọc</small></span>
+        </div>
+        <div class="badge">
+          <span class="badge__icon" aria-hidden="true">&#8962;</span>
+          <span class="badge__text">Home-made <small>công thức nhà làm</small></span>
+        </div>
+      </aside>
+
+      <article class="cell cell--price">
+        <p class="eyebrow">Ổ tiêu chuẩn</p>
+        <p class="price price--hero">25.000đ</p>
+        <p class="muted">Ăn kèm sốt phô mai tuỳ chọn.</p>
+      </article>
+
+      <article class="cell cell--order">
+        <p class="eyebrow">Giao nhanh</p>
+        <a class="btn btn--outline" href="#dat-hang">Đặt hàng ngay</a>
+        <p class="muted small">Hotline: 0900 xxx xxx</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="lien-he">
+    <img src="logo/LOGO.png" alt="" width="160" height="54" decoding="async" />
+    <p>© Bánh Mì Bơ Tỏi — Logo: logo/LOGO.png · Hero: logo/banh-moi-ra-lo.jpg · Nguyên liệu: logo/oar2.jpg</p>
+  </footer>
+
+  <script>
+    (function () {
+      var wrap = document.querySelector(".cell__video-wrap");
+      if (!wrap) return;
+      var video = wrap.querySelector("video");
+      var btn = wrap.querySelector(".video-toggle");
+      if (!video || !btn) return;
+      btn.addEventListener("click", function () {
+        if (video.paused) {
+          video.play().catch(function () {});
+          btn.setAttribute("aria-pressed", "true");
+          btn.textContent = "\u23F8";
+        } else {
+          video.pause();
+          btn.setAttribute("aria-pressed", "false");
+          btn.textContent = "\u25B6 ASMR";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
